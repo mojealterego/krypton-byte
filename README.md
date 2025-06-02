@@ -1,97 +1,178 @@
-## Hey 👋, I'm krypton-byte!  
-  
+<div align="center">
 
-<a href="https://github.com/krypton-byte" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/krypton_byte" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/krypton.byte.5" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>  
-  
+# 🚀 Hey there! I'm Puja Suara (krypton-byte) 
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Python+Developer+%26+AI+Enthusiast;WhatsApp+Automation+Expert;Open+Source+Contributor;Mathematics+Education+Student" alt="Typing SVG" />
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=krypton-byte&style=flat-square&color=blue" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/krypton-byte?label=Followers&style=flat-square&color=blue" alt="followers" />
+  <img src="https://img.shields.io/github/stars/krypton-byte?label=Stars&style=flat-square&color=yellow" alt="stars" />
+</p>
 
-### Glad to see you here!  
-I'm a python programmer who has turned freelancing into a full time career. i really like to write python programs neatly and prioritize hinting to understand, and now i'm learning kotlin and also jetpack compose i hope it can know and understand how to apply architecture cleanly  
-  
+</div>
 
-<br/>  
+---
 
+## 🎯 About Me
 
-## Rapidfire  
-<table><tr><td valign="top" width="50%">
+```python
+class KryptonByte:
+    def __init__(self):
+        self.name = "Puja Suara"
+        self.username = "krypton-byte"
+        self.location = "Majalengka, Indonesia"
+        self.education = "Mathematics Education @ Universitas Sindang Kasih"
+        self.interests = ["AI & LLM", "WhatsApp Automation", "Open Source"]
+        self.current_focus = ["Kotlin", "Jetpack Compose", "Clean Architecture"]
+        
+    def get_expertise(self):
+        return {
+            "languages": ["Python", "Kotlin", "JavaScript", "Dart"],
+            "frameworks": ["Django", "Flask", "Jetpack Compose"],
+            "specialties": ["WhatsApp Automation", "Bot Development", "API Design"],
+            "tools": ["Git", "Linux", "Docker", "VS Code"]
+        }
+    
+    def current_status(self):
+        return "Building innovative solutions & learning new technologies! 🔥"
+```
 
-- 🔭 I’m currently working on [Hujan Kode](https://github.com/krypton-byte)  
-  
+---
 
-- 🌱 I’m currently learning Kotlin and Jetpack Compose  
-  
-
-- ❓ Ask me about anything related to python stack and related technologies  
-  
-
-- ⚡ Fun fact: I've always been curious about technological developments  
-
-
-</td><td valign="top" width="50%">
+## 🌟 Featured Projects
 
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
 
+| 🚀 Project | ⭐ Stars | 📝 Description |
+|------------|----------|----------------|
+| [**neonize**](https://github.com/krypton-byte/neonize) | ![Stars](https://img.shields.io/github/stars/krypton-byte/neonize?style=flat-square) | 🤖 Advanced WhatsApp automation library written in Python |
+| [**tiktok-downloader**](https://github.com/krypton-byte/tiktok-downloader) | ![Stars](https://img.shields.io/github/stars/krypton-byte/tiktok-downloader?style=flat-square) | 📹 TikTok video downloader using Python |
+| [**thundra**](https://github.com/krypton-byte/thundra) | ![Stars](https://img.shields.io/github/stars/krypton-byte/thundra?style=flat-square) | ⚡ Framework for WhatsApp bot development |
+| [**xtempmail**](https://github.com/krypton-byte/xtempmail) | ![Stars](https://img.shields.io/github/stars/krypton-byte/xtempmail?style=flat-square) | 📨 Disposable email service Python library |
 
-</td></tr></table>  
+</div>
 
-<br/>  
+---
 
+## 🛠️ Tech Stack
 
-## Languages and Tools  
-<div align="center">  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="25" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="25" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="25" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="25" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="25" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="25" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="25" /></a>  
-<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="25" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="25" /></a>  
-<a href="https://www.arduino.cc/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/arduino.png" alt="Arduino" height="25" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="25" /></a>  
-<a href="https://www.djangoproject.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/django-original.svg" alt="Django" height="25" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="25" /></a>  
-</div>  
+<div align="center">
 
-<br/>  
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
+### Frameworks & Libraries
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-## Github Stats  
-<table><tr><td valign="top" width="50%">
+### Tools & Technologies
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<img src="https://github-readme-stats.vercel.app/api?username=krypton-byte&show_icons=true&count_private=true&hide_border=true" align="left" style="width: 100%" />
+</div>
 
-</td><td valign="top" width="50%">
+---
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krypton-byte&hide_border=true&layout=compact" align="left" style="width: 100%" />
+## 📊 GitHub Analytics
 
-</td></tr></table>  
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=krypton-byte&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krypton-byte&layout=compact&langs_count=8&theme=tokyonight"/>
+</div>
 
-<br/>  
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krypton-byte&theme=tokyonight" alt="GitHub Streak" />
+</div>
 
-  
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krypton-byte&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Graph" />
+</div>
 
-<br/>  
+---
 
-![Profile views counter](https://komarev.com/ghpvc/?username=krypton-byte&&style=flat-square)  
-  
+## 🎯 Current Focus
 
-<br/>  
+<div align="center">
 
+```mermaid
+mindmap
+  root((krypton-byte))
+    AI & LLM
+      Natural Language Processing
+      Machine Learning
+      Deep Learning
+    Mobile Development
+      Kotlin
+      Jetpack Compose
+      Android Architecture
+    Backend Development
+      API Design
+      Microservices
+      Database Optimization
+    Open Source
+      Community Contributions
+      Library Development
+      Documentation
+```
 
-<br />
+</div>
 
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)](https://krypton-byte.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/puja-suara-9448b620)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/KryptonByte)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krypton_byte)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/krypton.byte.5)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+
+</div>
+
+---
+
+## 💡 Fun Facts
+
+<div align="center">
+
+🎓 **Mathematics Education Student** with a passion for AI and LLM  
+🔥 **235+ Followers** and growing community  
+⭐ **500+ Stars** across repositories  
+🚀 **Freelance Developer** turned full-time  
+🤖 **WhatsApp Automation** specialist  
+🌟 **Open Source Enthusiast** contributing to the community  
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krypton-byte&theme=tokyonight" alt="Profile Summary" />
+</div>
+
+---
+
+<div align="center">
+
+### 🚀 "Code is like humor. When you have to explain it, it's bad." - Cory House
+
+**Thank you for visiting! Let's build something amazing together! 🌟**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+
+</div>
