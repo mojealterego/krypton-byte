@@ -2,7 +2,7 @@
 
 # 🚀 Hey there! I'm Puja Suara (krypton-byte) 
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Python+Developer+%26+AI+Enthusiast;WhatsApp+Automation+Expert;Open+Source+Contributor;Mathematics+Education+Student" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%26+AI+Enthusiast;React.js+%26+Python+Expert;WhatsApp+Automation+Specialist;Open+Source+Contributor" alt="Typing SVG" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=krypton-byte&style=flat-square&color=blue" alt="Profile views" />
@@ -24,14 +24,16 @@ class KryptonByte:
         self.location = "Majalengka, Indonesia"
         self.education = "Mathematics Education @ Universitas Sindang Kasih"
         self.interests = ["AI & LLM", "WhatsApp Automation", "Open Source"]
-        self.current_focus = ["Kotlin", "Jetpack Compose", "Clean Architecture"]
+        self.current_focus = ["React.js", "Kotlin", "Jetpack Compose", "Clean Architecture"]
         
     def get_expertise(self):
         return {
-            "languages": ["Python", "Kotlin", "JavaScript", "Dart"],
-            "frameworks": ["Django", "Flask", "Jetpack Compose"],
-            "specialties": ["WhatsApp Automation", "Bot Development", "API Design"],
-            "tools": ["Git", "Linux", "Docker", "VS Code"]
+            "languages": ["Python", "JavaScript", "TypeScript", "Kotlin", "Dart"],
+            "frontend": ["React.js", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
+            "backend": ["Django", "Flask", "FastAPI", "Node.js"],
+            "mobile": ["Jetpack Compose", "React Native"],
+            "specialties": ["Full Stack Development", "WhatsApp Automation", "API Design"],
+            "tools": ["Git", "Linux", "Docker", "VS Code", "Webpack"]
         }
     
     def current_status(self):
@@ -61,12 +63,18 @@ class KryptonByte:
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-### Frameworks & Libraries
+### Frontend Technologies
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Backend & Mobile Frameworks
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -138,7 +146,6 @@ mindmap
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/KryptonByte)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krypton_byte)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/krypton.byte.5)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 </div>
 
