@@ -90,92 +90,33 @@ class KryptonByte:
 </div>
 
 ---
+## 💰 Web3 / Crypto Wallets
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=krypton-byte&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krypton-byte&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krypton-byte&theme=tokyonight" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krypton-byte&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
+### 🔗 TRON
+- **USDC (TRC20)**  
+  `TVo1pPtya5WfpxKM6XttxbWMqh3drC1GTq`
 
 ---
 
-## 🎯 Current Focus
-
-<div align="center">
-
-```mermaid
-mindmap
-  root((krypton-byte))
-    AI & LLM
-      Natural Language Processing
-      Machine Learning
-      Deep Learning
-    Mobile Development
-      Kotlin
-      Jetpack Compose
-      Android Architecture
-    Backend Development
-      API Design
-      Microservices
-      Database Optimization
-    Open Source
-      Community Contributions
-      Library Development
-      Documentation
-```
-
-</div>
+### 🔶 BNB Smart Chain (BSC)
+- **BNB**  
+  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
 
 ---
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/Website-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)](https://krypton-byte.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/puja-suara-9448b620)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/KryptonByte)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/krypton_byte)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/krypton.byte.5)
-
-</div>
+### 🟦 Ethereum
+- **ETH**  
+  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
 
 ---
 
-## 💡 Fun Facts
+### 🟣 Polygon
+- **USDC (Polygon)**  
+  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
 
-<div align="center">
-
-🎓 **Mathematics Education Student** with a passion for AI and LLM  
-🔥 **235+ Followers** and growing community  
-⭐ **500+ Stars** across repositories  
-🚀 **Freelance Developer** turned full-time  
-🤖 **WhatsApp Automation** specialist  
-🌟 **Open Source Enthusiast** contributing to the community  
-
-</div>
-
+> ⚠️ Please send assets only on the specified network.
+> 
 ---
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krypton-byte&theme=tokyonight" alt="Profile Summary" />
-</div>
-
----
-
-<div align="center">
-
 ### 🚀 "Code is like humor. When you have to explain it, it's bad." - Cory House
 
 **Thank you for visiting! Let's build something amazing together! 🌟**
