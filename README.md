@@ -89,33 +89,7 @@ class KryptonByte:
 
 </div>
 
----
-## 💰 Web3 / Crypto Wallets
 
-### 🔗 TRON
-- **USDC (TRC20)**  
-  `TVo1pPtya5WfpxKM6XttxbWMqh3drC1GTq`
-
----
-
-### 🔶 BNB Smart Chain (BSC)
-- **BNB**  
-  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
-
----
-
-### 🟦 Ethereum
-- **ETH**  
-  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
-
----
-
-### 🟣 Polygon
-- **USDC (Polygon)**  
-  `0xD975052eFa4A57ece0779885b66ba4017f1A1638`
-
-> ⚠️ Please send assets only on the specified network.
-> 
 ---
 ### 🚀 "Code is like humor. When you have to explain it, it's bad." - Cory House
 
