@@ -1,100 +1,48 @@
 <div align="center">
 
-# 🚀 Hey there! I'm Puja Suara (krypton-byte) 
+# Hi, I'm Puja Suara 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%26+AI+Enthusiast;React.js+%26+Python+Expert;WhatsApp+Automation+Specialist;Open+Source+Contributor" alt="Typing SVG" />
 
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=krypton-byte&style=flat-square&color=blue" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/krypton-byte?label=Followers&style=flat-square&color=blue" alt="followers" />
   <img src="https://img.shields.io/github/stars/krypton-byte?label=Stars&style=flat-square&color=yellow" alt="stars" />
 </p>
 
 </div>
+<img width="1600" height="400" alt="WhatsApp Image 2026-08-25 at 12 31 42" src="https://github.com/user-attachments/assets/935e8daa-40d7-446e-a5d8-563dfdbd12cd" />
+<br>
 
----
+### 🧰 Stack
 
-## 🎯 About Me
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,kotlin,dart,go,react,nextjs,html,tailwind,django,flask,fastapi,nodejs,linux,docker,git,mysql,postgres" />
+</p>
 
-```python
-class KryptonByte:
-    def __init__(self):
-        self.name = "Puja Suara"
-        self.username = "krypton-byte"
-        self.location = "Majalengka, Indonesia"
-        self.education = "Mathematics Education @ Universitas Sindang Kasih"
-        self.interests = ["AI & LLM", "WhatsApp Automation", "Open Source"]
-        self.current_focus = ["React.js", "Kotlin", "Jetpack Compose", "Clean Architecture"]
-        
-    def get_expertise(self):
-        return {
-            "languages": ["Python", "JavaScript", "TypeScript", "Kotlin", "Dart"],
-            "frontend": ["React.js", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
-            "backend": ["Django", "Flask", "FastAPI", "Node.js"],
-            "mobile": ["Jetpack Compose", "React Native"],
-            "specialties": ["Full Stack Development", "WhatsApp Automation", "API Design"],
-            "tools": ["Git", "Linux", "Docker", "VS Code", "Webpack"]
-        }
-    
-    def current_status(self):
-        return "Building innovative solutions & learning new technologies! 🔥"
-```
+<br>
 
----
+### 📌 Featured Projects
 
-## 🌟 Featured Projects
+- **[neonize](https://github.com/krypton-byte/neonize)** — WhatsApp automation library for Python; the base layer several of my other bot tools are built on top of.
+  <br>![stars](https://img.shields.io/github/stars/krypton-byte/neonize?style=flat-square&color=blue) ![lang](https://img.shields.io/github/languages/top/krypton-byte/neonize?style=flat-square)
 
-<div align="center">
+- **[tryx](https://github.com/krypton-byte/tryx)** — Rust-powered Python SDK for WhatsApp automation, built async-first with typed APIs and a focus on runtime performance.
+  <br>![stars](https://img.shields.io/github/stars/krypton-byte/tryx?style=flat-square&color=blue) ![lang](https://img.shields.io/github/languages/top/krypton-byte/tryx?style=flat-square)
 
-| 🚀 Project | ⭐ Stars | 📝 Description |
-|------------|----------|----------------|
-| [**neonize**](https://github.com/krypton-byte/neonize) | ![Stars](https://img.shields.io/github/stars/krypton-byte/neonize?style=flat-square) | 🤖 Advanced WhatsApp automation library written in Python |
-| [**tiktok-downloader**](https://github.com/krypton-byte/tiktok-downloader) | ![Stars](https://img.shields.io/github/stars/krypton-byte/tiktok-downloader?style=flat-square) | 📹 TikTok video downloader using Python |
-| [**thundra**](https://github.com/krypton-byte/thundra) | ![Stars](https://img.shields.io/github/stars/krypton-byte/thundra?style=flat-square) | ⚡ Framework for WhatsApp bot development |
-| [**xtempmail**](https://github.com/krypton-byte/xtempmail) | ![Stars](https://img.shields.io/github/stars/krypton-byte/xtempmail?style=flat-square) | 📨 Disposable email service Python library |
+- **[thundra](https://github.com/krypton-byte/thundra)** — High-level bot framework built on top of Neonize, for building WhatsApp bots faster.
+  <br>![stars](https://img.shields.io/github/stars/krypton-byte/thundra?style=flat-square&color=blue) ![lang](https://img.shields.io/github/languages/top/krypton-byte/thundra?style=flat-square)
 
-</div>
+- **[tiktok-downloader](https://github.com/krypton-byte/tiktok-downloader)** — Lightweight Python tool for downloading TikTok videos without watermark.
+  <br>![stars](https://img.shields.io/github/stars/krypton-byte/tiktok-downloader?style=flat-square&color=blue) ![lang](https://img.shields.io/github/languages/top/krypton-byte/tiktok-downloader?style=flat-square)
 
----
+- **[xtempmail](https://github.com/krypton-byte/xtempmail)** — Disposable/temporary email library for Python, with sync and async support for reading, replying to, and managing inbox messages.
+  <br>![stars](https://img.shields.io/github/stars/krypton-byte/xtempmail?style=flat-square&color=blue) ![lang](https://img.shields.io/github/languages/top/krypton-byte/xtempmail?style=flat-square)
 
-## 🛠️ Tech Stack
+<br>
 
-<div align="center">
+### 📊 GitHub Stats
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-### Frontend Technologies
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend & Mobile Frameworks
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### Tools & Technologies
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-</div>
-
-
----
-### 🚀 "Code is like humor. When you have to explain it, it's bad." - Cory House
-
-**Thank you for visiting! Let's build something amazing together! 🌟**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=krypton-byte&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=krypton-byte&theme=tokyonight&hide_border=true" />
+</p>
